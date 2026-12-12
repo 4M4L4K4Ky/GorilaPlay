@@ -9,6 +9,10 @@
   Pega la URL, elige formato y carpeta, y listo.
 </p>
 
+<p align="center">
+  <a href="https://gitdiagram.com/4m4l4k4ky/gorilaplay?utm_source=readme&utm_medium=badge"><img src="https://gitdiagram.com/diagram-badge.svg" alt="Architecture diagram"></a>
+</p>
+
 ---
 
 <p align="center">
