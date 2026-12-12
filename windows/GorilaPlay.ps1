@@ -11,7 +11,7 @@ Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 
 $ErrorActionPreference = "Stop"
-$Version = "1.2.2"
+$Version = "1.2.3"
 
 # Windows PowerShell 5.1 no activa TLS 1.2 por defecto y GitHub lo exige.
 try {
